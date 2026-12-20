@@ -1,8 +1,13 @@
-# Lendue landing page
+# Lendue website
 
 The public website for Lendue: a small static site with the landing page, the support page, the privacy policy and the terms. There is no build step.
 
 The app is not in this repository. It lives in [SaadOpencode1/lendue-app](https://github.com/SaadOpencode1/lendue-app) and runs at <https://app.lendue.com/>.
+
+## Branches
+
+- `master` is the production branch. It publishes to <https://lendue.pages.dev/>.
+- `develop` is the working branch for day-to-day edits. Send changes there and merge them into `master` to publish.
 
 ## Files
 
@@ -24,7 +29,7 @@ Open <http://127.0.0.1:8080/>. Clean links such as `/support` work, as they do o
 
 ## Deploy
 
-The site is plain static files. It deploys to the Cloudflare Pages project `lendue` (<https://lendue.pages.dev/>). Either connect this repository to Cloudflare Pages with no build command and the output directory set to `/`, or deploy from a checkout with:
+The site is plain static files and deploys to the Cloudflare Pages project `lendue`. A deploy from `master` goes live on <https://lendue.pages.dev/>; a deploy from `develop` gives a preview link. Either connect this repository to Cloudflare Pages with no build command, production branch `master` and output directory `/`, or deploy from a checkout of the branch with:
 
 ```sh
 npx wrangler pages deploy . --project-name lendue
