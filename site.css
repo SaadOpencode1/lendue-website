@@ -10,28 +10,28 @@
    so the page never waits on a third party and never flashes a fallback font. */
 @font-face {
   font-family: 'Bricolage Grotesque';
-  src: url('/fonts/bricolage-400.ttf') format('truetype');
+  src: url('fonts/bricolage-400.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: block;
 }
 @font-face {
   font-family: 'Bricolage Grotesque';
-  src: url('/fonts/bricolage-600.ttf') format('truetype');
+  src: url('fonts/bricolage-600.ttf') format('truetype');
   font-weight: 600;
   font-style: normal;
   font-display: block;
 }
 @font-face {
   font-family: 'Bricolage Grotesque';
-  src: url('/fonts/bricolage-700.ttf') format('truetype');
+  src: url('fonts/bricolage-700.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
   font-display: block;
 }
 @font-face {
   font-family: 'Bricolage Grotesque';
-  src: url('/fonts/bricolage-800.ttf') format('truetype');
+  src: url('fonts/bricolage-800.ttf') format('truetype');
   font-weight: 800;
   font-style: normal;
   font-display: block;
