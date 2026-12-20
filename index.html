@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lendue — track what you lend and borrow</title>
+<meta name="description" content="Lendue is a loan tracker for things and money. One clear list, balances per person, reminders before the due date, and a share link the other side can confirm." />
+<meta property="og:title" content="Lendue — track what you lend and borrow" />
+<meta property="og:description" content="One clear list for the money and things you lend or borrow, with reminders, balances and share links." />
+<meta property="og:image" content="/img/feature-1024x500.png" />
+<link rel="icon" href="/img/icon-512.png" />
+<meta name="theme-color" content="#080f1c" id="theme-color" />
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('lendue-theme'); } catch (e) {}
+    var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : (light ? 'light' : 'dark'));
+  })();
+</script>
+<link rel="preload" href="/fonts/bricolage-400.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="preload" href="/fonts/bricolage-800.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="stylesheet" href="/site.css" />
+<script src="/theme.js" defer></script>
+<script src="/zoom.js" defer></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img class="mark" src="/img/icon-512.png" width="36" height="36" alt="Lendue logo" />
+      <span class="brand-name">Lendue</span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">Questions</a>
+      <a href="/support">Support</a>
+      <a href="/privacy-policy">Privacy</a>
+      <a class="nav-btn" href="https://lendue-app.pages.dev/login">Sign in</a>
+      <a class="nav-btn nav-btn-signup" href="https://lendue-app.pages.dev/signup">Sign up</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch between light and dark" title="Light or dark">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+    <a class="btn btn-primary btn-sm" href="#get-app">Get the app</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Loan tracker for things and money</span>
+        <h1>Never worry about <em>losing your stuff</em> again.</h1>
+        <p class="lede">Lendue keeps the drill you lent, the €20 you covered, and the date it is due — in one clear list, with a reminder before it turns awkward.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://lendue-app.pages.dev/">Open the web app</a>
+          <a class="btn btn-ghost" href="#screens">See the screens</a>
+          <a class="btn btn-ghost" href="mailto:lendue.app@gmail.com?subject=Tell%20me%20when%20Lendue%20is%20out">Tell me when it ships</a>
+        </div>
+        <p class="hero-note">Use it now in your browser. Android and iOS are in review. Free to start · No ads · No tracking.</p>
+      </div>
+      <button class="phone zoomable" type="button" aria-label="Zoom in on this screen">
+        <img class="dark-only" src="/img/hero-screen.png" width="1080" height="2340" loading="lazy" alt="The Lendue item list, with lent and borrowed cards and due dates" />
+        <img class="light-only" src="/img/light/hero-screen.png" width="1080" height="2340" loading="lazy" alt="The Lendue item list in light mode, with lent and borrowed cards and due dates" />
+      </button>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span class="pill"><i></i>10 entries free</span>
+      <span class="pill"><i></i>No ads, no tracking SDKs</span>
+      <span class="pill"><i></i>Passwords stored as a salted hash</span>
+      <span class="pill"><i></i>Delete your account in Settings</span>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">What it does</span>
+        <h2>Two things to track. One clear list.</h2>
+        <p>Every entry is either borrowed or lent, and either money or an item. Lendue keeps the rest tidy.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="tile t-indigo"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+          <h3>One list, colour coded</h3>
+          <p>Cards show which way things went, who has what, and when it is due — without opening a spreadsheet.</p>
+        </article>
+        <article class="card">
+          <div class="tile t-cyan"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 3 3 4-6"/></svg></div>
+          <h3>Balances that add up</h3>
+          <p>A running net balance: what you are owed, what you owe, what is overdue. Analytics slices it by person and by period.</p>
+        </article>
+        <article class="card">
+          <div class="tile t-amber"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/></svg></div>
+          <h3>Reminders that happen</h3>
+          <p>Set a return date and Lendue writes a reminder and a calendar event, so a borrowed tent does not become a donated one.</p>
+        </article>
+        <article class="card">
+          <div class="tile t-green"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div>
+          <h3>Share and confirm</h3>
+          <p>Send a loan link. The other person marks it received or returned, and you both stop guessing.</p>
+        </article>
+        <article class="card">
+          <div class="tile t-pink"><svg viewBox="0 0 24 24"><path d="M4 7h3l2 11h9l2-8H7"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg></div>
+          <h3>Photos and part payments</h3>
+          <p>Attach a photo or a receipt as proof, and log instalments when someone pays you back over weeks.</p>
+        </article>
+        <article class="card">
+          <div class="tile t-violet"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/><path d="M12 3v18M3 12h18"/></svg></div>
+          <h3>Yours to look at</h3>
+          <p>Light and dark mode, nine accent colours, high contrast, five currencies plus a custom symbol, and more than 100 languages.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How it works</span>
+        <h2>Three taps, then forget about it.</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Log the entry</h3>
+          <p>Lent or borrowed, money or item, the person, and the date. A note and a photo if you want them.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Let the reminder do it</h3>
+          <p>The return date becomes a reminder and a calendar event. When it passes, send a friendly nudge.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Close it out</h3>
+          <p>Mark it returned or received yourself, or send the loan link and let the other person confirm.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Screens</span>
+        <h2>The real app, not a drawing.</h2>
+        <p>Six real screens. They follow the theme you pick. Swipe sideways.</p>
+      </div>
+      <div class="shots">
+        <figure class="zoomable"><img class="dark-only" src="/img/items.png" width="1080" height="1920" loading="lazy" alt="Item list" /><img class="light-only" src="/img/light/items.png" width="1080" height="1920" loading="lazy" alt="Item list in light mode" /><figcaption>The list</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="/img/analytics.png" width="1080" height="1920" loading="lazy" alt="Analytics chart" /><img class="light-only" src="/img/light/analytics.png" width="1080" height="1920" loading="lazy" alt="Analytics chart in light mode" /><figcaption>Analytics</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="/img/money.png" width="1080" height="1920" loading="lazy" alt="Money tab with balances" /><img class="light-only" src="/img/light/money.png" width="1080" height="1920" loading="lazy" alt="Money tab with balances in light mode" /><figcaption>Money</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="/img/add-entry.png" width="1080" height="1920" loading="lazy" alt="Adding an entry" /><img class="light-only" src="/img/light/add-entry.png" width="1080" height="1920" loading="lazy" alt="Adding an entry in light mode" /><figcaption>Add an entry</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="/img/themes.png" width="1080" height="1920" loading="lazy" alt="Colour theme picker" /><img class="light-only" src="/img/light/themes.png" width="1080" height="1920" loading="lazy" alt="Colour theme picker in light mode" /><figcaption>Colours</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="/img/settings.png" width="1080" height="1920" loading="lazy" alt="Settings" /><img class="light-only" src="/img/light/settings.png" width="1080" height="1920" loading="lazy" alt="Settings in light mode" /><figcaption>Settings</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Pricing</span>
+        <h2>Free to use. Pay only if you outgrow it.</h2>
+        <p>No ads, and nothing is sold about you. Pro and themes are bought inside the app.</p>
+      </div>
+      <div class="prices">
+        <article class="card price">
+          <span class="tag">Free</span>
+          <div class="amount">$0</div>
+          <p style="color:var(--muted)">Everything you need to track a normal week.</p>
+          <ul>
+            <li>10 entries</li>
+            <li>Reminders and calendar events</li>
+            <li>Share links and confirmations</li>
+            <li>Photos, notes and part payments</li>
+          </ul>
+        </article>
+        <article class="card price feat">
+          <span class="tag">Lendue Pro</span>
+          <div class="amount">$1.99 <span>/ month</span></div>
+          <p style="color:var(--muted)">Or $14.99 a year. For people who lend a lot.</p>
+          <ul>
+            <li>Unlimited entries</li>
+            <li>CSV export of your ledger</li>
+            <li>Monthly report of your own logs</li>
+            <li>Cancels from your store account</li>
+          </ul>
+        </article>
+        <article class="card price">
+          <span class="tag">Colour themes</span>
+          <div class="amount">$0.99 <span>each</span></div>
+          <p style="color:var(--muted)">One-off, yours forever. Not part of Pro.</p>
+          <ul>
+            <li>Nine accents in total</li>
+            <li>Light and dark versions</li>
+            <li>High-contrast option</li>
+            <li>Default colour is free</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Questions</span>
+        <h2>Answers, without the small print.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What does Lendue store?</summary>
+          <p>Your account (username, email, and a phone number if you use one), your entries, photos you attach, a push token if you allow notifications, and your local preferences. Passwords are stored as a salted hash. The <a href="/privacy-policy">privacy policy</a> lists each one.</p>
+        </details>
+        <details>
+          <summary>Does it sell my data or show ads?</summary>
+          <p>No. There are no advertising networks and no analytics SDKs in the app, and nothing is sold or rented.</p>
+        </details>
+        <details>
+          <summary>How does the share link work?</summary>
+          <p>Each link carries a one-time token, not your account. Whoever opens it sees the item, the amount and the currency, and can mark it received or returned. Send it only to the person involved.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>Yes. Your entries live in your account so they survive a new phone, and so a share link can reach the other person.</p>
+        </details>
+        <details>
+          <summary>How do I delete everything?</summary>
+          <p>Settings → Delete account removes your entries, your account row and this device's push token. If you cannot sign in, write to <a href="mailto:lendue.app@gmail.com">lendue.app@gmail.com</a> and we remove it.</p>
+        </details>
+        <details>
+          <summary>Which phones does it run on?</summary>
+          <p>Android 7 and newer, and iOS 15 and newer. There is also a <a href="https://lendue-app.pages.dev/">web version</a> that runs in the browser.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="get-app">
+    <div class="wrap">
+      <div class="cta">
+        <h2>The awkward part stops here.</h2>
+        <p>Pick your phone, or use the web app in your browser. The Google Play button opens the store listing. The App Store button sends us an email, and we write back when the iPhone version is ready.</p>
+        <div class="stores">
+          <a class="btn btn-primary btn-lg" href="https://lendue-app.pages.dev/">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+            Web app
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://play.google.com/store/apps/details?id=com.saadpy15.snack577c845231e64672973d43d542d190d4" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3 14.9 12 3.6 21.7a1.6 1.6 0 0 1-.6-1.3V3.6c0-.5.2-1 .6-1.3zM16.3 13.2l2.6 2.4-11 6.2 8.4-8.6zM18.9 8.4l2.6 2.4c.7.6.7 1.8 0 2.4l-2.6 2.4-3-2.7 3-2.5zM7.9 1.9l11 6.2-2.6 2.4-8.4-8.6z"/></svg>
+            Google Play
+          </a>
+          <a class="btn btn-ghost btn-lg" href="mailto:lendue.app@gmail.com?subject=Tell%20me%20when%20Lendue%20is%20on%20the%20App%20Store">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.9c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.5.8-3.2 2-1.4 2.4-.4 5.9 1 7.8.6 1 1.4 2 2.5 2 1 0 1.4-.7 2.6-.7 1.2 0 1.5.7 2.6.6 1.1 0 1.8-1 2.4-1.9.8-1.1 1-2.1 1.1-2.2-.1 0-2.2-.9-2.2-3zM14.4 6.7c.5-.6.9-1.5.8-2.4-.8 0-1.7.5-2.3 1.2-.5.6-.9 1.5-.8 2.4.9.1 1.8-.5 2.3-1.2z"/></svg>
+            App Store
+          </a>
+        </div>
+        <p class="store-note">Android 7 and newer, and iOS 15 and newer. Free to start, no ads, no tracking.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot, zoomed in">
+  <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+  <img alt="" />
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="about">
+      <a class="brand" href="/"><img class="mark" src="/img/icon-512.png" width="36" height="36" alt="Lendue logo" /><span class="brand-name">Lendue</span></a>
+      <p>A small loan tracker for the things and money you pass around.</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#screens">Screens</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy-policy">Privacy policy</a></li>
+        <li><a href="/terms">Terms of service</a></li>
+        <li><a href="mailto:lendue.app@gmail.com">lendue.app@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="legal">
+      <span>© 2026 Lendue</span>
+      <span>Android · iOS · Web</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
