@@ -7,7 +7,8 @@ The app is not in this repository. It lives in [SaadOpencode1/lendue-app](https:
 ## Branches
 
 - `master` is the production branch. It publishes to <https://lendue.pages.dev/>.
-- `develop` is the working branch for day-to-day edits. Send changes there and merge them into `master` to publish.
+- `develop` is the working branch for day-to-day edits. Send changes there and merge them into `master` when they are ready to publish.
+- After cloning, switch to the working branch: `git checkout develop`.
 
 ## Files
 
@@ -18,6 +19,7 @@ The app is not in this repository. It lives in [SaadOpencode1/lendue-app](https:
 - `zoom.js` — screenshot lightbox
 - `fonts/` — Bricolage Grotesque
 - `img/` — icon, social image and screenshots (dark in `img/`, light in `img/light/`)
+- `_redirects` — keeps this README off the public site
 
 ## Preview locally
 
@@ -29,11 +31,16 @@ Open <http://127.0.0.1:8080/>. Clean links such as `/support` work, as they do o
 
 ## Deploy
 
-The site is plain static files and deploys to the Cloudflare Pages project `lendue`. A deploy from `master` goes live on <https://lendue.pages.dev/>; a deploy from `develop` gives a preview link. Either connect this repository to Cloudflare Pages with no build command, production branch `master` and output directory `/`, or deploy from a checkout of the branch with:
+The site is plain static files and deploys to the Cloudflare Pages project `lendue`.
+
+- **On push, once connected:** connect this repository to the `lendue` project in the Cloudflare dashboard (production branch `master`, no build command, output directory `/`). After that, every push to `master` publishes <https://lendue.pages.dev/> and other branches such as `develop` get preview links.
+- **Manual:** from a checkout of `master`, with a Cloudflare login that can deploy the `lendue` project:
 
 ```sh
 npx wrangler pages deploy . --project-name lendue
 ```
+
+A manual deploy from `develop` creates a preview deployment instead of publishing live.
 
 ## Where the screenshots come from
 
