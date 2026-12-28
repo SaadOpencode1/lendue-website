@@ -4,7 +4,7 @@ The public website for Lendue: a small static site with the landing page, the su
 
 The site is published with GitHub Pages at <https://saadopencode1.github.io/lendue-website/>. The final landing address will be <https://lendue.com/>.
 
-The app is not in this repository. The web app runs at <https://app.lendue.com/>, and the buttons and links on every page point there. See the `app.lendue.com` note under Custom domain for the DNS record it needs.
+The app is not in this repository. The web app address is <https://app.lendue.com/>, and the buttons and links on every page point there. See the `app.lendue.com` note under Custom domain for the DNS record it needs before it serves the new build.
 
 ## Branches
 
@@ -59,7 +59,13 @@ Do not add `CNAME` before the DNS points at GitHub Pages: GitHub then redirects 
 
 ### Custom domain `app.lendue.com`
 
-`app.lendue.com` is a custom domain of the Cloudflare Pages project `lendue-app`, which is in the same Cloudflare account as the `lendue` project. The zone for `lendue.com` is in another Cloudflare account, so the DNS record must be made there. In that account, open the DNS records for `lendue.com` and add a record with type `CNAME`, name `app` and target `lendue-app.pages.dev`, with the proxy turned off (DNS only, grey cloud). Remove any old A, AAAA or CNAME record for `app` first, because a CNAME cannot share a name with them. Do not proxy this record: Cloudflare blocks a proxied CNAME between two accounts (error 1014). The domain is already attached to the `lendue-app` project, so Cloudflare Pages checks the record, issues the HTTPS certificate and serves the new web app at <https://app.lendue.com/> as soon as the record is live. Until the record is set, `app.lendue.com` still answers from the old build, and the same new build is at <https://lendue-app.pages.dev/>.
+`app.lendue.com` is a custom domain of the Cloudflare Pages project `lendue-app` (the same Cloudflare account as the `lendue` project). The zone for `lendue.com` is in another Cloudflare account, so the DNS record must be made there. In that account, open the DNS records for `lendue.com`:
+
+1. Delete the old A, AAAA or CNAME record for `app`.
+2. Add a record: type `CNAME`, name `app`, target `lendue-app.pages.dev`, proxy off (DNS only, grey cloud). A CNAME cannot share its name with other records. Keep the proxy off: Cloudflare blocks a proxied CNAME between two accounts (error 1014).
+3. Wait a minute or two. Cloudflare Pages checks the record, issues the HTTPS certificate and serves the new web app at <https://app.lendue.com/>.
+
+If `app.lendue.com` still shows the old build after the record is live, remove `app.lendue.com` from the old Cloudflare Pages project in that account. Until the record is set, `app.lendue.com` answers from an old build, and the new build is at <https://lendue-app.pages.dev/>. The old copy of this site at <https://lendue.com/> also still links to <https://lendue-app.pages.dev/>.
 
 ### Cloudflare Pages mirror
 
