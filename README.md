@@ -19,7 +19,7 @@ The app is not in this repository. The web app address is <https://app.lendue.co
 - `site.css` — all styles, light and dark themes
 - `theme.js` — light/dark switch
 - `zoom.js` — screenshot lightbox
-- `fonts/` — Bricolage Grotesque
+- `fonts/` — Lexend
 - `img/` — icon, social image and screenshots (dark in `img/`, light in `img/light/`)
 - `.nojekyll` — tells GitHub Pages to serve the files as they are, with no Jekyll build
 - `_redirects` — Cloudflare Pages only; it sends `/README.md` to `/` on `lendue.pages.dev`. On GitHub Pages, `README.md` and `_redirects` are served as plain files.
@@ -77,4 +77,4 @@ npx wrangler pages deploy . --project-name lendue
 
 ## Where the screenshots come from
 
-The screenshots in `img/` are made from the app by the screenshot scripts in the app repository (`scripts/capture-store-shots.mjs` and `scripts/make-store-graphics.py`), then copied here. This repository is the only home of the site; the app repository no longer keeps a copy.
+The screenshots in `img/` and `img/light/` show the current Graphite UI of the web app. They are raw 1080×2340 captures (540×1170 at 2x) from the local web build, taken with a headless Edge script that loads fixture data, in dark mode for `img/` and light mode for `img/light/`. The hero image and the eight screens are copied here with their names changed (for example `hero-screen.png`, `items.png`, `money.png`, `analytics.png`, `reminders.png`, `qr-handoff.png`, `add-entry.png`, `themes.png`, `settings.png`). `img/feature-1024x500.png` is the social image in the Graphite style. This repository is the only home of the site; the app repository no longer keeps a copy.

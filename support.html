@@ -6,7 +6,7 @@
 <title>Lendue — Support</title>
 <meta name="description" content="Help with the Lendue loan tracker: billing, reminders, share links, permissions and account deletion." />
 <link rel="icon" href="img/icon-512.png" />
-<meta name="theme-color" content="#080f1c" id="theme-color" />
+<meta name="theme-color" content="#07080b" id="theme-color" />
 <script>
   (function () {
     var saved = null;
@@ -15,8 +15,8 @@
     document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : (light ? 'light' : 'dark'));
   })();
 </script>
-<link rel="preload" href="fonts/bricolage-400.ttf" as="font" type="font/ttf" crossorigin />
-<link rel="preload" href="fonts/bricolage-800.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="preload" href="fonts/lexend-400.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="preload" href="fonts/lexend-700.ttf" as="font" type="font/ttf" crossorigin />
 <link rel="stylesheet" href="site.css" />
 <script src="theme.js" defer></script>
 </head>
@@ -51,7 +51,13 @@
       <p><strong>Contact.</strong> Write to <a href="mailto:lendue.app@gmail.com">lendue.app@gmail.com</a> and describe what happened. Include the phone model, the app version from Settings → About, and the steps you took. We answer within a few days.</p>
 
       <h2>How do I start using Lendue?</h2>
-      <p>Create an account with an email and a username, then tap the plus button to add an entry. Choose whether you lent or borrowed, pick money or an item, and set a return date if you want a reminder.</p>
+      <p>Create an account with an email and a username, then tap the plus button to add an entry. Choose whether you lent or borrowed, pick money or an item, and set a return date if you want a reminder. The app has four tabs: Items, Money, Reminders and Settings. On the Money tab you can switch between List and Analytics.</p>
+
+      <h2>How does the QR hand-off work?</h2>
+      <p>Open an entry and tap QR. The other person scans the code in the Lendue phone app. It adds the loan to their list, or marks it returned when they give it back. On the web you can show QR codes but not scan them yet.</p>
+
+      <h2>What is Track Record?</h2>
+      <p>Lendue looks at the entries you already marked done and shows a Trust badge on a person's cards: reliable, sometimes late, or often late. It is built only from your own entries, and nothing is shared with other people.</p>
 
       <h2>Why do I see a limit?</h2>
       <p>The first 10 entries are free. Lendue Pro removes the limit and adds CSV export. A colour theme is a separate one-off purchase. Both are bought inside the app.</p>
@@ -70,6 +76,7 @@
         <li><strong>Calendar</strong> — only when you set a return reminder, to create that event.</li>
         <li><strong>Contacts</strong> — only when you tap the contact button to pick a name.</li>
         <li><strong>Photos</strong> — only when you attach a picture to an entry.</li>
+        <li><strong>Camera</strong> — only when you scan a QR code in the phone app.</li>
         <li><strong>Notifications</strong> — for return reminders and loan-link confirmations.</li>
       </ul>
       <p>You can refuse any of them and still use the rest of the app.</p>

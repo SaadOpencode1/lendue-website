@@ -9,7 +9,7 @@
 <meta property="og:description" content="One clear list for the money and things you lend or borrow, with reminders, balances and share links." />
 <meta property="og:image" content="https://saadopencode1.github.io/lendue-website/img/feature-1024x500.png" />
 <link rel="icon" href="img/icon-512.png" />
-<meta name="theme-color" content="#080f1c" id="theme-color" />
+<meta name="theme-color" content="#07080b" id="theme-color" />
 <script>
   (function () {
     var saved = null;
@@ -18,8 +18,8 @@
     document.documentElement.setAttribute('data-theme', saved === 'light' || saved === 'dark' ? saved : (light ? 'light' : 'dark'));
   })();
 </script>
-<link rel="preload" href="fonts/bricolage-400.ttf" as="font" type="font/ttf" crossorigin />
-<link rel="preload" href="fonts/bricolage-800.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="preload" href="fonts/lexend-400.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="preload" href="fonts/lexend-700.ttf" as="font" type="font/ttf" crossorigin />
 <link rel="stylesheet" href="site.css" />
 <script src="theme.js" defer></script>
 <script src="zoom.js" defer></script>
@@ -63,7 +63,7 @@
           <a class="btn btn-ghost" href="#screens">See the screens</a>
           <a class="btn btn-ghost" href="mailto:lendue.app@gmail.com?subject=Tell%20me%20when%20Lendue%20is%20out">Tell me when it ships</a>
         </div>
-        <p class="hero-note">Use it now in your browser. Android and iOS are in review. Free to start · No ads · No tracking.</p>
+        <p class="hero-note">Use it now in your browser. Also on Android and iOS. Free to start · No ads · No tracking.</p>
       </div>
       <button class="phone zoomable" type="button" aria-label="Zoom in on this screen">
         <img class="dark-only" src="img/hero-screen.png" width="1080" height="2340" loading="lazy" alt="The Lendue item list, with lent and borrowed cards and due dates" />
@@ -90,34 +90,34 @@
       </div>
       <div class="cards">
         <article class="card">
-          <div class="tile t-indigo"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+          <div class="tile t-sky"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
           <h3>One list, colour coded</h3>
           <p>Cards show which way things went, who has what, and when it is due — without opening a spreadsheet.</p>
         </article>
         <article class="card">
-          <div class="tile t-cyan"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 3 3 4-6"/></svg></div>
+          <div class="tile t-green"><svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l4-5 3 3 4-6"/></svg></div>
           <h3>Balances that add up</h3>
           <p>A running net balance: what you are owed, what you owe, what is overdue. Analytics slices it by person and by period.</p>
         </article>
         <article class="card">
           <div class="tile t-amber"><svg viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/></svg></div>
           <h3>Reminders that happen</h3>
-          <p>Set a return date and Lendue writes a reminder and a calendar event, so a borrowed tent does not become a donated one.</p>
+          <p>Set a return date and Lendue writes a reminder and a calendar event. The Reminders tab in the web app lists what is due.</p>
         </article>
         <article class="card">
-          <div class="tile t-green"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div>
-          <h3>Share and confirm</h3>
-          <p>Send a loan link. The other person marks it received or returned, and you both stop guessing.</p>
+          <div class="tile t-green"><svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z"/></svg></div>
+          <h3>Share, confirm or scan a QR</h3>
+          <p>Send a loan link, or show a QR code from a card. The other person scans it in Lendue to add the loan to their list or mark it returned.</p>
         </article>
         <article class="card">
-          <div class="tile t-pink"><svg viewBox="0 0 24 24"><path d="M4 7h3l2 11h9l2-8H7"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg></div>
-          <h3>Photos and part payments</h3>
-          <p>Attach a photo or a receipt as proof, and log instalments when someone pays you back over weeks.</p>
+          <div class="tile t-pink"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.2 5.5.8-4 3.9 1 5.6L12 15.8 7 18.5l1-5.6-4-3.9 5.5-.8z"/></svg></div>
+          <h3>Track Record</h3>
+          <p>See how reliable each person is, built from your own entries. A Trust badge on the card shows who returns things on time.</p>
         </article>
         <article class="card">
-          <div class="tile t-violet"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/><path d="M12 3v18M3 12h18"/></svg></div>
+          <div class="tile t-violet"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></div>
           <h3>Yours to look at</h3>
-          <p>Light and dark mode, nine accent colours, high contrast, five currencies plus a custom symbol, and more than 100 languages.</p>
+          <p>The new Graphite look with Lexend type. Light and dark mode, nine pastel colours, high contrast, five currencies plus a custom symbol, and 108 languages.</p>
         </article>
       </div>
     </div>
@@ -143,7 +143,7 @@
         <div class="step">
           <div class="num">3</div>
           <h3>Close it out</h3>
-          <p>Mark it returned or received yourself, or send the loan link and let the other person confirm.</p>
+          <p>Mark it returned or received yourself, send the loan link, or show a QR code for the other person to scan.</p>
         </div>
       </div>
     </div>
@@ -154,15 +154,17 @@
       <div class="sec-head">
         <span class="kicker">Screens</span>
         <h2>The real app, not a drawing.</h2>
-        <p>Six real screens. They follow the theme you pick. Swipe sideways.</p>
+        <p>Eight real screens in the new Graphite look. They follow the theme you pick. Swipe sideways.</p>
       </div>
       <div class="shots">
-        <figure class="zoomable"><img class="dark-only" src="img/items.png" width="1080" height="1920" loading="lazy" alt="Item list" /><img class="light-only" src="img/light/items.png" width="1080" height="1920" loading="lazy" alt="Item list in light mode" /><figcaption>The list</figcaption></figure>
-        <figure class="zoomable"><img class="dark-only" src="img/analytics.png" width="1080" height="1920" loading="lazy" alt="Analytics chart" /><img class="light-only" src="img/light/analytics.png" width="1080" height="1920" loading="lazy" alt="Analytics chart in light mode" /><figcaption>Analytics</figcaption></figure>
-        <figure class="zoomable"><img class="dark-only" src="img/money.png" width="1080" height="1920" loading="lazy" alt="Money tab with balances" /><img class="light-only" src="img/light/money.png" width="1080" height="1920" loading="lazy" alt="Money tab with balances in light mode" /><figcaption>Money</figcaption></figure>
-        <figure class="zoomable"><img class="dark-only" src="img/add-entry.png" width="1080" height="1920" loading="lazy" alt="Adding an entry" /><img class="light-only" src="img/light/add-entry.png" width="1080" height="1920" loading="lazy" alt="Adding an entry in light mode" /><figcaption>Add an entry</figcaption></figure>
-        <figure class="zoomable"><img class="dark-only" src="img/themes.png" width="1080" height="1920" loading="lazy" alt="Colour theme picker" /><img class="light-only" src="img/light/themes.png" width="1080" height="1920" loading="lazy" alt="Colour theme picker in light mode" /><figcaption>Colours</figcaption></figure>
-        <figure class="zoomable"><img class="dark-only" src="img/settings.png" width="1080" height="1920" loading="lazy" alt="Settings" /><img class="light-only" src="img/light/settings.png" width="1080" height="1920" loading="lazy" alt="Settings in light mode" /><figcaption>Settings</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/items.png" width="1080" height="2340" loading="lazy" alt="Items tab with lent and borrowed cards" /><img class="light-only" src="img/light/items.png" width="1080" height="2340" loading="lazy" alt="Items tab in light mode" /><figcaption>Items</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/money.png" width="1080" height="2340" loading="lazy" alt="Money tab with net balance" /><img class="light-only" src="img/light/money.png" width="1080" height="2340" loading="lazy" alt="Money tab in light mode" /><figcaption>Money</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/analytics.png" width="1080" height="2340" loading="lazy" alt="Analytics chart" /><img class="light-only" src="img/light/analytics.png" width="1080" height="2340" loading="lazy" alt="Analytics chart in light mode" /><figcaption>Analytics</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/reminders.png" width="1080" height="2340" loading="lazy" alt="Reminders tab with upcoming returns" /><img class="light-only" src="img/light/reminders.png" width="1080" height="2340" loading="lazy" alt="Reminders tab in light mode" /><figcaption>Reminders</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/qr-handoff.png" width="1080" height="2340" loading="lazy" alt="QR hand-off code for a loan" /><img class="light-only" src="img/light/qr-handoff.png" width="1080" height="2340" loading="lazy" alt="QR hand-off code in light mode" /><figcaption>QR hand-off</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/add-entry.png" width="1080" height="2340" loading="lazy" alt="Adding an entry" /><img class="light-only" src="img/light/add-entry.png" width="1080" height="2340" loading="lazy" alt="Adding an entry in light mode" /><figcaption>Add entry</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/themes.png" width="1080" height="2340" loading="lazy" alt="Colour themes sheet" /><img class="light-only" src="img/light/themes.png" width="1080" height="2340" loading="lazy" alt="Colour themes sheet in light mode" /><figcaption>Colours</figcaption></figure>
+        <figure class="zoomable"><img class="dark-only" src="img/settings.png" width="1080" height="2340" loading="lazy" alt="Settings" /><img class="light-only" src="img/light/settings.png" width="1080" height="2340" loading="lazy" alt="Settings in light mode" /><figcaption>Settings</figcaption></figure>
       </div>
     </div>
   </section>
@@ -202,10 +204,10 @@
           <div class="amount">$0.99 <span>each</span></div>
           <p style="color:var(--muted)">One-off, yours forever. Not part of Pro.</p>
           <ul>
-            <li>Nine accents in total</li>
+            <li>Nine accents: blue plus eight pastels</li>
             <li>Light and dark versions</li>
             <li>High-contrast option</li>
-            <li>Default colour is free</li>
+            <li>Default blue is free</li>
           </ul>
         </article>
       </div>
@@ -230,6 +232,14 @@
         <details>
           <summary>How does the share link work?</summary>
           <p>Each link carries a one-time token, not your account. Whoever opens it sees the item, the amount and the currency, and can mark it received or returned. Send it only to the person involved.</p>
+        </details>
+        <details>
+          <summary>How does the QR hand-off work?</summary>
+          <p>Open an entry and tap QR. The other person scans the code in the Lendue phone app. It adds the loan to their list, or marks it returned when they give it back. On the web you can show QR codes but not scan them yet.</p>
+        </details>
+        <details>
+          <summary>What is Track Record?</summary>
+          <p>Lendue looks at the entries you already marked done and shows a Trust badge on a person's cards: reliable, sometimes late, or often late. It is built only from your own entries, and nothing is shared with other people.</p>
         </details>
         <details>
           <summary>Do I need an account?</summary>

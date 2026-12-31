@@ -11,7 +11,7 @@
 
   function paint(theme) {
     root.setAttribute('data-theme', theme);
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f7fc' : '#080f1c');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f6f8' : '#07080b');
   }
 
   paint(root.getAttribute('data-theme') || 'dark');
